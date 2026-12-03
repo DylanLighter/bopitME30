@@ -1,0 +1,65 @@
+# Vuon's Contribution - Score and LED Feedback
+
+class ScoreManager:
+    def __init__(self):
+        self.score = 0
+
+    def update_score(self, correct, reaction_time):
+        if correct:
+            self.score += 1
+            cp.pixels.fill((0, 255, 0))
+
+            print("Reaction Time:", reaction_time, "seconds")
+            print("Current Score:", self.score)
+
+        else:
+            cp.pixels.fill((255, 0, 0))
+
+            print("Game Over")
+            print("Final Score:", self.score)
+
+
+# Create an object
+game_score = ScoreManager()
+
+def update_score(correct, reaction_time):
+    game_score.update_score(correct, reaction_time)
+
+
+# Justification:
+# I created the ScoreManager class to manage
+# the score and control the LED colors.
+#
+# The game_score object stores the player's
+# score throughout the game.
+#
+# I used the constructor to initialize the
+# score to zero.
+#
+# I used if-else to check the player's response.
+# If the response is correct, the score increases
+# by one and the LEDs turn green. Otherwise,
+# the LEDs turn red and the final score is displayed.
+#
+# Using classes, objects, and functions helps
+# organize the program and avoid repeated code.
+
+
+# Self-Evaluation:
+# I believe I deserve 85 out of 100 points
+# based on my contribution to this project.
+#
+# I completed my assigned responsibilities
+# by developing the score management and
+# LED feedback system.
+#
+# I applied Python concepts learned in ME 30,
+# including functions, conditional statements,
+# classes, and objects.
+#
+# My contribution helps players track their
+# performance and receive immediate feedback.
+#
+# Although I completed my assigned part,
+# I believe there is still room for improvement
+# in my programming skills and code efficiency.
