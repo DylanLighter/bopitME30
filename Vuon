@@ -1,0 +1,33 @@
+# Vuon's Contribution - Score and LED Feedback
+
+def update_score(correct, reaction_time):
+    global score
+
+    if correct:
+        score += 1
+        cp.pixels.fill((0, 255, 0))
+
+        print("Reaction Time:", reaction_time, "seconds")
+        print("Current Score:", score)
+
+    else:
+        cp.pixels.fill((255, 0, 0))
+
+        print("Game Over")
+        print("Final Score:", score)
+
+# Justification:
+# I created this function to update the score
+# and control the LED colors during the game.
+#
+# The global variable allows me to update the
+# score without resetting it after each round.
+#
+# I used if-else to check the player's response.
+# If the response is correct, the score increases
+# by one and the LEDs turn green. Otherwise,
+# the LEDs turn red and the program displays
+# the final score.
+#
+# This function also helps me avoid writing
+# the same code again in every round.
