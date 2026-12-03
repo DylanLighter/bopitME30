@@ -18,8 +18,6 @@ class ScoreManager:
             print("Game Over")
             print("Final Score:", self.score)
 
-
-# Create an object
 game_score = ScoreManager()
 
 def update_score(correct, reaction_time):
@@ -27,39 +25,28 @@ def update_score(correct, reaction_time):
 
 
 # Justification:
-# I created the ScoreManager class to manage
-# the score and control the LED colors.
+# I created the ScoreManager class to manage the player's score and LED feedback
+# during the game. The game_score object stores the score, and the constructor
+# sets it to zero at the beginning.
 #
-# The game_score object stores the player's
-# score throughout the game.
+# I used if-else statements to check the player's response. If the response is
+# correct, the score increases by one, the LEDs turn green, and the reaction
+# time and current score are displayed. Otherwise, the LEDs turn red, and
+# the program displays the final score.
 #
-# I used the constructor to initialize the
-# score to zero.
-#
-# I used if-else to check the player's response.
-# If the response is correct, the score increases
-# by one and the LEDs turn green. Otherwise,
-# the LEDs turn red and the final score is displayed.
-#
-# Using classes, objects, and functions helps
-# organize the program and avoid repeated code.
+# I used classes and objects to keep my code organized and make it easier
+# for my group members to use my function without repeating the same code
+# in every round.
 
 
 # Self-Evaluation:
-# I believe I deserve 85 out of 100 points
-# based on my contribution to this project.
+# I believe I deserve 85 out of 100 points based on my contribution to this
+# project. I completed my assigned responsibilities by developing the score
+# management and LED feedback system.
 #
-# I completed my assigned responsibilities
-# by developing the score management and
-# LED feedback system.
+# I applied Python concepts learned in ME 30, including functions, conditional
+# statements, classes, and objects. My contribution helps players track their
+# performance and receive immediate feedback throughout the game.
 #
-# I applied Python concepts learned in ME 30,
-# including functions, conditional statements,
-# classes, and objects.
-#
-# My contribution helps players track their
-# performance and receive immediate feedback.
-#
-# Although I completed my assigned part,
-# I believe there is still room for improvement
-# in my programming skills and code efficiency.
+# Although I completed my assigned part, I believe there is still room for
+# improvement in my programming skills and the efficiency of my code.
